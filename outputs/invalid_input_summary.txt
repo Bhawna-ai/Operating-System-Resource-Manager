@@ -1,0 +1,11 @@
+Time quantum for Round Robin:   ! Invalid input: time quantum must be an integer, got 'abc'
+Time quantum for Round Robin:   ! Invalid input: time quantum must be >= 1, got 0
+Time quantum for Round Robin:   ! Invalid input: time quantum must be >= 1, got -5
+Number of frames:   ! Invalid input: frame count must be an integer, got 'xyz'
+Number of frames:   ! Invalid input: frame count must be <= 64, got 99
+! Unknown option - please enter a number from 0 to 9.
+! Unknown option - please enter a number from 0 to 9.
+! Unknown option - please enter a number from 0 to 9.
+! Unknown option - please enter a number from 0 to 9.
+Path to JSON input file:   ! Error: input file not found: missing.json
+Goodbye.

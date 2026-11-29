@@ -1,0 +1,99 @@
+2026-11-29 12:17:42,824 | INFO | main | loaded input file data/sample_input.json
+2026-11-29 12:17:42,824 | INFO | analysis | full analysis started -> outputs
+2026-11-29 12:17:42,824 | INFO | analysis | scheduling run: 6 processes, quantum=3, best=SRTF
+2026-11-29 12:17:44,260 | INFO | analysis | page replacement: frames=3 faults={'FIFO': 15, 'LRU': 12, 'OPT': 9}
+2026-11-29 12:17:44,657 | INFO | analysis | allocation: failed={'first': 1, 'best': 0, 'worst': 1}
+2026-11-29 12:17:44,785 | INFO | analysis | banker request P1 [1, 0, 2] -> granted
+2026-11-29 12:17:44,785 | INFO | analysis | banker request P4 [3, 3, 0] -> denied
+2026-11-29 12:17:44,785 | INFO | analysis | banker request P0 [0, 2, 0] -> denied
+2026-11-29 12:17:44,785 | INFO | analysis | deadlock detection result: [1, 2, 3, 4]
+2026-11-29 12:17:44,786 | INFO | analysis | disk run: head=53 best=SSTF
+2026-11-29 12:17:44,969 | INFO | analysis | full analysis finished: 19 files
+2026-11-29 12:17:44,997 | INFO | bashbridge | bash script sysinfo.sh ok
+2026-11-29 12:17:45,199 | INFO | main | loaded input file data/boundary_input.json
+2026-11-29 12:17:45,199 | INFO | analysis | full analysis started -> outputs/boundary
+2026-11-29 12:17:45,199 | INFO | analysis | scheduling run: 3 processes, quantum=1, best=FCFS
+2026-11-29 12:17:46,109 | INFO | analysis | page replacement: frames=1 faults={'FIFO': 3, 'LRU': 3, 'OPT': 3}
+2026-11-29 12:17:46,375 | INFO | analysis | allocation: failed={'first': 1, 'best': 1, 'worst': 1}
+2026-11-29 12:17:46,458 | INFO | analysis | banker request P0 [0] -> granted
+2026-11-29 12:17:46,459 | INFO | analysis | deadlock detection result: []
+2026-11-29 12:17:46,459 | INFO | analysis | disk run: head=0 best=FCFS
+2026-11-29 12:17:46,581 | INFO | analysis | full analysis finished: 10 files
+2026-11-29 12:17:46,602 | INFO | bashbridge | bash script sysinfo.sh ok
+2026-11-29 12:17:46,784 | INFO | main | loaded input file /home/claude/os_resource_manager/data/sample_input.json
+2026-11-29 12:17:46,785 | INFO | main | interactive session started
+2026-11-29 12:17:46,785 | INFO | analysis | scheduling run: 6 processes, quantum=3, best=SRTF
+2026-11-29 12:17:46,786 | INFO | analysis | page replacement: frames=3 faults={'FIFO': 15, 'LRU': 12, 'OPT': 9}
+2026-11-29 12:17:46,786 | INFO | analysis | allocation: failed={'first': 1, 'best': 0, 'worst': 1}
+2026-11-29 12:17:46,787 | INFO | analysis | banker request P1 [1, 0, 2] -> granted
+2026-11-29 12:17:46,787 | INFO | analysis | banker request P4 [3, 3, 0] -> denied
+2026-11-29 12:17:46,787 | INFO | analysis | banker request P0 [0, 2, 0] -> denied
+2026-11-29 12:17:46,787 | INFO | analysis | deadlock detection result: [1, 2, 3, 4]
+2026-11-29 12:17:46,787 | INFO | analysis | disk run: head=53 best=SSTF
+2026-11-29 12:17:46,816 | INFO | bashbridge | bash script sysinfo.sh ok
+2026-11-29 12:17:46,834 | INFO | bashbridge | bash script log_summary.sh ok
+2026-11-29 12:17:46,834 | INFO | main | interactive session ended
+2026-11-29 12:17:46,926 | INFO | main | loaded input file /home/claude/os_resource_manager/data/sample_input.json
+2026-11-29 12:17:46,926 | INFO | main | interactive session started
+2026-11-29 12:17:46,927 | WARNING | main | invalid user input for 'Time quantum for Round Robin': 'abc' (time quantum must be an integer, got 'abc')
+2026-11-29 12:17:46,927 | WARNING | main | invalid user input for 'Time quantum for Round Robin': '0' (time quantum must be >= 1, got 0)
+2026-11-29 12:17:46,927 | WARNING | main | invalid user input for 'Time quantum for Round Robin': '-5' (time quantum must be >= 1, got -5)
+2026-11-29 12:17:46,927 | INFO | analysis | scheduling run: 6 processes, quantum=3, best=SRTF
+2026-11-29 12:17:46,927 | WARNING | main | invalid user input for 'Number of frames': 'xyz' (frame count must be an integer, got 'xyz')
+2026-11-29 12:17:46,928 | WARNING | main | invalid user input for 'Number of frames': '99' (frame count must be <= 64, got 99)
+2026-11-29 12:17:46,928 | INFO | analysis | page replacement: frames=5 faults={'FIFO': 9, 'LRU': 7, 'OPT': 7}
+2026-11-29 12:17:46,928 | WARNING | main | unknown menu option '500'
+2026-11-29 12:17:46,928 | WARNING | main | unknown menu option '20'
+2026-11-29 12:17:46,928 | WARNING | main | unknown menu option 'up'
+2026-11-29 12:17:46,928 | WARNING | main | unknown menu option 'left'
+2026-11-29 12:17:46,928 | ERROR | main | input file not found: missing.json
+2026-11-29 12:17:46,928 | INFO | main | interactive session ended
+2026-11-29 20:55:04,328 | INFO | main | loaded input file B:\OS Resource Manager\os_resource_manager\data\sample_input.json
+2026-11-29 20:55:04,328 | INFO | main | interactive session started
+2026-11-29 20:58:19,131 | WARNING | main | unknown menu option 'python -m pip install -r requirements.txt'
+2026-11-29 20:58:21,253 | INFO | main | interactive session ended
+2026-11-29 20:59:35,575 | INFO | main | loaded input file B:\OS Resource Manager\os_resource_manager\data\sample_input.json
+2026-11-29 20:59:35,575 | INFO | main | interactive session started
+2026-11-29 20:59:38,003 | INFO | main | interactive session ended
+2026-11-29 21:00:03,973 | INFO | main | loaded input file B:\OS Resource Manager\os_resource_manager\data\sample_input.json
+2026-11-29 21:00:03,973 | INFO | main | interactive session started
+2026-11-29 21:00:20,365 | INFO | analysis | scheduling run: 6 processes, quantum=3, best=SRTF
+2026-11-29 21:00:26,525 | INFO | analysis | page replacement: frames=2 faults={'FIFO': 15, 'LRU': 17, 'OPT': 13}
+2026-11-29 21:00:35,926 | INFO | analysis | allocation: failed={'first': 1, 'best': 0, 'worst': 1}
+2026-11-29 21:00:37,645 | INFO | analysis | allocation: failed={'first': 1, 'best': 0, 'worst': 1}
+2026-11-29 21:00:40,255 | INFO | analysis | banker request P1 [1, 0, 2] -> granted
+2026-11-29 21:00:40,255 | INFO | analysis | banker request P4 [3, 3, 0] -> denied
+2026-11-29 21:00:40,256 | INFO | analysis | banker request P0 [0, 2, 0] -> denied
+2026-11-29 21:00:40,256 | INFO | analysis | deadlock detection result: [1, 2, 3, 4]
+2026-11-29 21:00:40,843 | WARNING | main | unknown menu option ''
+2026-11-29 21:00:43,676 | WARNING | main | unknown menu option ''
+2026-11-29 21:00:43,903 | WARNING | main | unknown menu option ''
+2026-11-29 21:00:44,105 | WARNING | main | unknown menu option ''
+2026-11-29 21:00:44,515 | INFO | analysis | banker request P1 [1, 0, 2] -> granted
+2026-11-29 21:00:44,531 | INFO | analysis | banker request P4 [3, 3, 0] -> denied
+2026-11-29 21:00:44,531 | INFO | analysis | banker request P0 [0, 2, 0] -> denied
+2026-11-29 21:00:44,531 | INFO | analysis | deadlock detection result: [1, 2, 3, 4]
+2026-11-29 21:00:45,722 | INFO | main | interactive session ended
+2026-11-29 21:00:52,195 | INFO | main | loaded input file B:\OS Resource Manager\os_resource_manager\data\sample_input.json
+2026-11-29 21:00:52,195 | INFO | main | interactive session started
+2026-11-29 21:00:53,726 | INFO | analysis | banker request P1 [1, 0, 2] -> granted
+2026-11-29 21:00:53,726 | INFO | analysis | banker request P4 [3, 3, 0] -> denied
+2026-11-29 21:00:53,726 | INFO | analysis | banker request P0 [0, 2, 0] -> denied
+2026-11-29 21:00:53,726 | INFO | analysis | deadlock detection result: [1, 2, 3, 4]
+2026-11-29 21:00:54,712 | INFO | analysis | banker request P1 [1, 0, 2] -> granted
+2026-11-29 21:00:54,713 | INFO | analysis | banker request P4 [3, 3, 0] -> denied
+2026-11-29 21:00:54,713 | INFO | analysis | banker request P0 [0, 2, 0] -> denied
+2026-11-29 21:00:54,713 | INFO | analysis | deadlock detection result: [1, 2, 3, 4]
+2026-11-29 21:01:04,751 | INFO | analysis | disk run: head=3 best=SSTF
+2026-11-29 21:01:23,482 | INFO | analysis | disk run: head=53 best=SSTF
+2026-11-29 21:01:26,032 | INFO | analysis | full analysis started -> B:\OS Resource Manager\os_resource_manager\outputs
+2026-11-29 21:01:26,033 | INFO | analysis | scheduling run: 6 processes, quantum=3, best=SRTF
+2026-11-29 21:01:29,703 | INFO | analysis | page replacement: frames=3 faults={'FIFO': 15, 'LRU': 12, 'OPT': 9}
+2026-11-29 21:01:29,842 | INFO | analysis | allocation: failed={'first': 1, 'best': 0, 'worst': 1}
+2026-11-29 21:01:29,913 | INFO | analysis | banker request P1 [1, 0, 2] -> granted
+2026-11-29 21:01:29,913 | INFO | analysis | banker request P4 [3, 3, 0] -> denied
+2026-11-29 21:01:29,913 | INFO | analysis | banker request P0 [0, 2, 0] -> denied
+2026-11-29 21:01:29,913 | INFO | analysis | deadlock detection result: [1, 2, 3, 4]
+2026-11-29 21:01:29,913 | INFO | analysis | disk run: head=53 best=SSTF
+2026-11-29 21:01:30,012 | INFO | analysis | full analysis finished: 20 files
+2026-11-29 21:01:53,701 | INFO | main | interactive session ended

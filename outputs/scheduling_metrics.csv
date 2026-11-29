@@ -1,0 +1,6 @@
+Algorithm,Avg wait,Avg turnaround,Avg response,CPU util,Throughput
+FCFS,13.17,18.83,13.17,100.0%,0.176
+SJF,10.00,15.67,10.00,100.0%,0.176
+SRTF,8.50,14.17,5.67,100.0%,0.176
+Priority,12.67,18.33,12.67,100.0%,0.176
+RR(q=3),17.83,23.50,5.67,100.0%,0.176

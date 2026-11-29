@@ -1,0 +1,44 @@
+test_denied_request_leaves_state_unchanged (test_deadlock.DeadlockTests.test_denied_request_leaves_state_unchanged) ... ok
+test_detection (test_deadlock.DeadlockTests.test_detection) ... ok
+test_invalid_inputs (test_deadlock.DeadlockTests.test_invalid_inputs) ... ok
+test_invalid_request_arguments (test_deadlock.DeadlockTests.test_invalid_request_arguments) ... ok
+test_request_exceeds_claim (test_deadlock.DeadlockTests.test_request_exceeds_claim) ... ok
+test_request_granted_then_unsafe_denied (test_deadlock.DeadlockTests.test_request_granted_then_unsafe_denied) ... ok
+test_safe_sequence (test_deadlock.DeadlockTests.test_safe_sequence) ... ok
+test_unsafe_initial_state (test_deadlock.DeadlockTests.test_unsafe_initial_state) ... ok
+test_boundary_head_and_requests_at_edges (test_disk.DiskTests.test_boundary_head_and_requests_at_edges) ... ok
+test_every_request_is_served (test_disk.DiskTests.test_every_request_is_served) ... ok
+test_invalid_inputs (test_disk.DiskTests.test_invalid_inputs) ... ok
+test_left_direction (test_disk.DiskTests.test_left_direction) ... ok
+test_single_request_and_duplicates (test_disk.DiskTests.test_single_request_and_duplicates) ... ok
+test_textbook_totals (test_disk.DiskTests.test_textbook_totals) ... ok
+test_unknown_algorithm (test_disk.DiskTests.test_unknown_algorithm) ... ok
+test_bash_scripts (test_integration.IntegrationTests.test_bash_scripts) ... ok
+test_cli_missing_input_returns_error_code (test_integration.IntegrationTests.test_cli_missing_input_returns_error_code) ... ok
+test_full_analysis_writes_outputs (test_integration.IntegrationTests.test_full_analysis_writes_outputs) ... ok
+test_load_data_errors (test_integration.IntegrationTests.test_load_data_errors) ... ok
+test_logging_creates_file (test_integration.IntegrationTests.test_logging_creates_file) ... ok
+test_menu_handles_eof (test_integration.IntegrationTests.test_menu_handles_eof) ... ok
+test_menu_survives_bad_input (test_integration.IntegrationTests.test_menu_survives_bad_input) ... ok
+test_allocation_invalid (test_memory.MemoryTests.test_allocation_invalid) ... ok
+test_allocation_strategies (test_memory.MemoryTests.test_allocation_strategies) ... ok
+test_allocation_too_large_request (test_memory.MemoryTests.test_allocation_too_large_request) ... ok
+test_belady_anomaly_detected (test_memory.MemoryTests.test_belady_anomaly_detected) ... ok
+test_boundary_one_frame_and_many_frames (test_memory.MemoryTests.test_boundary_one_frame_and_many_frames) ... ok
+test_invalid_inputs (test_memory.MemoryTests.test_invalid_inputs) ... ok
+test_optimal_is_lower_bound (test_memory.MemoryTests.test_optimal_is_lower_bound) ... ok
+test_textbook_fault_counts (test_memory.MemoryTests.test_textbook_fault_counts) ... ok
+test_boundary_idle_gap_at_start_and_middle (test_scheduler.SchedulerTests.test_boundary_idle_gap_at_start_and_middle) ... ok
+test_boundary_single_process (test_scheduler.SchedulerTests.test_boundary_single_process) ... ok
+test_fcfs_known_values (test_scheduler.SchedulerTests.test_fcfs_known_values) ... ok
+test_invalid_inputs (test_scheduler.SchedulerTests.test_invalid_inputs) ... ok
+test_invalid_quantum (test_scheduler.SchedulerTests.test_invalid_quantum) ... ok
+test_round_robin_conserves_burst (test_scheduler.SchedulerTests.test_round_robin_conserves_burst) ... ok
+test_rr_huge_quantum_equals_fcfs (test_scheduler.SchedulerTests.test_rr_huge_quantum_equals_fcfs) ... ok
+test_sjf_known_values (test_scheduler.SchedulerTests.test_sjf_known_values) ... ok
+test_srtf_never_worse_than_sjf (test_scheduler.SchedulerTests.test_srtf_never_worse_than_sjf) ... ok
+
+----------------------------------------------------------------------
+Ran 39 tests in 1.909s
+
+OK

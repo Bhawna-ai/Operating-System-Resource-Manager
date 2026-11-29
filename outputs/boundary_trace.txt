@@ -1,0 +1,226 @@
+=== PROCESS SCHEDULING (quantum=1) ===
+Input workload
++-----+---------+-------+----------+
+| PID | Arrival | Burst | Priority |
++-----+---------+-------+----------+
+| A   | 5       | 1     | 0        |
+| B   | 5       | 1     | 0        |
+| C   | 30      | 2     | 1        |
++-----+---------+-------+----------+
+
+-- FCFS --
+| IDLE | A | B | IDLE | C |
+0      5   6   7      30  32
++-----+-------+--------+------+------------+----------+
+| PID | Start | Finish | Wait | Turnaround | Response |
++-----+-------+--------+------+------------+----------+
+| A   | 5     | 6      | 0    | 1          | 0        |
+| B   | 6     | 7      | 1    | 2          | 1        |
+| C   | 30    | 32     | 0    | 2          | 0        |
++-----+-------+--------+------+------------+----------+
+
+-- SJF --
+| IDLE | A | B | IDLE | C |
+0      5   6   7      30  32
++-----+-------+--------+------+------------+----------+
+| PID | Start | Finish | Wait | Turnaround | Response |
++-----+-------+--------+------+------------+----------+
+| A   | 5     | 6      | 0    | 1          | 0        |
+| B   | 6     | 7      | 1    | 2          | 1        |
+| C   | 30    | 32     | 0    | 2          | 0        |
++-----+-------+--------+------+------------+----------+
+
+-- SRTF --
+| IDLE | A | B | IDLE | C |
+0      5   6   7      30  32
++-----+-------+--------+------+------------+----------+
+| PID | Start | Finish | Wait | Turnaround | Response |
++-----+-------+--------+------+------------+----------+
+| A   | 5     | 6      | 0    | 1          | 0        |
+| B   | 6     | 7      | 1    | 2          | 1        |
+| C   | 30    | 32     | 0    | 2          | 0        |
++-----+-------+--------+------+------------+----------+
+
+-- Priority --
+| IDLE | A | B | IDLE | C |
+0      5   6   7      30  32
++-----+-------+--------+------+------------+----------+
+| PID | Start | Finish | Wait | Turnaround | Response |
++-----+-------+--------+------+------------+----------+
+| A   | 5     | 6      | 0    | 1          | 0        |
+| B   | 6     | 7      | 1    | 2          | 1        |
+| C   | 30    | 32     | 0    | 2          | 0        |
++-----+-------+--------+------+------------+----------+
+
+-- RR(q=1) --
+| IDLE | A | B | IDLE | C |
+0      5   6   7      30  32
++-----+-------+--------+------+------------+----------+
+| PID | Start | Finish | Wait | Turnaround | Response |
++-----+-------+--------+------+------------+----------+
+| A   | 5     | 6      | 0    | 1          | 0        |
+| B   | 6     | 7      | 1    | 2          | 1        |
+| C   | 30    | 32     | 0    | 2          | 0        |
++-----+-------+--------+------+------------+----------+
+
+Summary
++-----------+----------+----------------+--------------+----------+------------+
+| Algorithm | Avg wait | Avg turnaround | Avg response | CPU util | Throughput |
++-----------+----------+----------------+--------------+----------+------------+
+| FCFS      | 0.33     | 1.67           | 0.33         | 12.5%    | 0.094      |
+| SJF       | 0.33     | 1.67           | 0.33         | 12.5%    | 0.094      |
+| SRTF      | 0.33     | 1.67           | 0.33         | 12.5%    | 0.094      |
+| Priority  | 0.33     | 1.67           | 0.33         | 12.5%    | 0.094      |
+| RR(q=1)   | 0.33     | 1.67           | 0.33         | 12.5%    | 0.094      |
++-----------+----------+----------------+--------------+----------+------------+
+Observation: lowest avg waiting = FCFS (0.33); highest = FCFS (0.33); best response = FCFS (0.33).
+
+
+=== SCHEDULING ON ADDITIONAL DATASETS ===
+
+=== PAGE REPLACEMENT (1 frames) ===
+Reference string: 1 1 2 2 1
+
+-- FIFO trace --
++------+------+--------+--------+---------+
+| Step | Page | Frames | Result | Evicted |
++------+------+--------+--------+---------+
+| 1    | 1    | 1      | FAULT  | -       |
+| 2    | 1    | 1      | hit    | -       |
+| 3    | 2    | 2      | FAULT  | 1       |
+| 4    | 2    | 2      | hit    | -       |
+| 5    | 1    | 1      | FAULT  | 2       |
++------+------+--------+--------+---------+
+
+-- LRU trace --
++------+------+--------+--------+---------+
+| Step | Page | Frames | Result | Evicted |
++------+------+--------+--------+---------+
+| 1    | 1    | 1      | FAULT  | -       |
+| 2    | 1    | 1      | hit    | -       |
+| 3    | 2    | 2      | FAULT  | 1       |
+| 4    | 2    | 2      | hit    | -       |
+| 5    | 1    | 1      | FAULT  | 2       |
++------+------+--------+--------+---------+
+
+-- OPT trace --
++------+------+--------+--------+---------+
+| Step | Page | Frames | Result | Evicted |
++------+------+--------+--------+---------+
+| 1    | 1    | 1      | FAULT  | -       |
+| 2    | 1    | 1      | hit    | -       |
+| 3    | 2    | 2      | FAULT  | 1       |
+| 4    | 2    | 2      | hit    | -       |
+| 5    | 1    | 1      | FAULT  | 2       |
++------+------+--------+--------+---------+
+
+Summary
++-----------+--------+------+------------+
+| Algorithm | Faults | Hits | Fault rate |
++-----------+--------+------+------------+
+| FIFO      | 3      | 2    | 60.0%      |
+| LRU       | 3      | 2    | 60.0%      |
+| OPT       | 3      | 2    | 60.0%      |
++-----------+--------+------+------------+
+
+=== PAGE-FAULT CURVES ===
+Reference string of the sample dataset
++--------+------+-----+-----+
+| Frames | FIFO | LRU | OPT |
++--------+------+-----+-----+
+| 1      | 3    | 3   | 3   |
+| 2      | 2    | 2   | 2   |
+| 3      | 2    | 2   | 2   |
++--------+------+-----+-----+
+Belady check on string 1 2 3 4 1 2 5 1 2 3 4 5: FIFO faults rise 9->10 when frames go 3->4
+
+=== CONTIGUOUS ALLOCATION ===
+Free holes: [10]   Requests: [10, 1]
+
+-- FIRST-FIT --
++---------+-------------------+
+| Request | Placement         |
++---------+-------------------+
+| 10      | hole #0 (size 10) |
+| 1       | FAILED            |
++---------+-------------------+
+Holes left: [0]  free=0  largest=0
+
+-- BEST-FIT --
++---------+-------------------+
+| Request | Placement         |
++---------+-------------------+
+| 10      | hole #0 (size 10) |
+| 1       | FAILED            |
++---------+-------------------+
+Holes left: [0]  free=0  largest=0
+
+-- WORST-FIT --
++---------+-------------------+
+| Request | Placement         |
++---------+-------------------+
+| 10      | hole #0 (size 10) |
+| 1       | FAILED            |
++---------+-------------------+
+Holes left: [0]  free=0  largest=0
+
+Summary
++----------+--------+-----------------+------------+--------------+
+| Strategy | Failed | Ext. frag cases | Free total | Largest hole |
++----------+--------+-----------------+------------+--------------+
+| first    | 1      | 0               | 0          | 0            |
+| best     | 1      | 0               | 0          | 0            |
+| worst    | 1      | 0               | 0          | 0            |
++----------+--------+-----------------+------------+--------------+
+
+=== DEADLOCK: BANKER'S ALGORITHM ===
+Initial state, Available = [0]
++---------+-----+------------+------+
+| Process | Max | Allocation | Need |
++---------+-----+------------+------+
+| P0      | [1] | [1]        | [0]  |
++---------+-----+------------+------+
+Safety check: SAFE, sequence <P0>
+   run P0 with Work=[0]
+
+Resource requests (applied in order, state changes when granted):
++---------+---------+----------+----------------------------+
+| Process | Request | Decision | Reason                     |
++---------+---------+----------+----------------------------+
+| P0      | [0]     | GRANTED  | granted; safe sequence: P0 |
++---------+---------+----------+----------------------------+
+Available after requests: [0]
+
+=== DEADLOCK: DETECTION ===
+Deadlocked processes: none
+
+=== DISK SCHEDULING (head=0, size=2, direction=left) ===
+Requests: [0, 1]
++-----------+-----------------------+----------------+
+| Algorithm | Head path             | Total movement |
++-----------+-----------------------+----------------+
+| FCFS      | 0 -> 0 -> 1           | 1              |
+| SSTF      | 0 -> 0 -> 1           | 1              |
+| SCAN      | 0 -> 0 -> 0 -> 1      | 1              |
+| C-SCAN    | 0 -> 0 -> 1 -> 1 -> 0 | 2              |
+| LOOK      | 0 -> 0 -> 1           | 1              |
+| C-LOOK    | 0 -> 1 -> 0           | 2              |
++-----------+-----------------------+----------------+
+Observation: lowest movement = FCFS (1 cylinders).
+
+=== HOST SNAPSHOT (Bash) ===
+Hostname       : vm
+Kernel         : Linux 6.18.44-fc-v880
+CPU cores      : 1
+Load (1/5/15m) : 0.20 0.06 0.02
+Memory (MB)    : total=3991 used=279 free=3781
+Disk /          : size=252G used=6.6G avail=10G (40%)
+Top 5 processes by CPU:
+    PID COMMAND         %CPU %MEM
+    334 python3         96.5  2.3
+      1 process_api      0.2  0.1
+     28 kworker/u4:1-ex  0.0  0.0
+     69 rclone-filestor  0.0  0.7
+     11 kworker/0:1-mm_  0.0  0.0
+
+Files written to outputs/boundary: analysis_report.txt, chart_allocation.png, chart_belady.png, chart_disk.png, chart_gantt.png, chart_page_faults.png, chart_scheduling.png, disk_scheduling.csv, page_faults_vs_frames.csv, scheduling_metrics.csv

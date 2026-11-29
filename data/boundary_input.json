@@ -1,0 +1,12 @@
+{
+  "scheduling": {"quantum": 1, "processes": [
+    {"pid": "A", "arrival": 5, "burst": 1, "priority": 0},
+    {"pid": "B", "arrival": 5, "burst": 1, "priority": 0},
+    {"pid": "C", "arrival": 30, "burst": 2, "priority": 1}]},
+  "memory": {"frames": 1, "max_frames": 3, "reference_string": [1,1,2,2,1], "belady_string": [1,2,3,4,1,2,5,1,2,3,4,5],
+             "partitions": [10], "requests": [10, 1]},
+  "deadlock": {"banker": {"available": [0], "max": [[1]], "allocation": [[1]]},
+               "requests": [{"pid": 0, "request": [0]}],
+               "detection": {"available": [0], "allocation": [[1]], "request": [[0]]}},
+  "disk": {"head": 0, "size": 2, "direction": "left", "requests": [0, 1]}
+}
